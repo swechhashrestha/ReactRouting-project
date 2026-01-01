@@ -1,0 +1,62 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+
+.register-page {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  height: 100vh;
+  background: linear-gradient(to right, #9ac3e6, #a7b0f0);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.register-card {
+  width: 50%;
+  height: 500px;
+  margin-bottom: 10px;
+  background: #fff;
+  display: flex;
+  border-radius: 12px;
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.2);
+}
+
+.register {
+  flex: 1;
+  padding: 40px;
+}
+
+.register h2 {
+  margin-bottom: 30px;
+  color: #333;
+}
+
+.row {
+  display: flex;
+  gap: 20px;
+}
+
+.register input,
+.register select {
+  width: 95%;
+  border: none;
+  border-bottom: 1px solid #ccc;
+  padding: 10px 5px;
+  margin-bottom: 25px;
+  outline: none;
+}
+
+.register button {
+  background: rgb(123, 126, 216);
+  color: #4a43d1;
+  border: none;
+  padding: 12px 30px;
+  border-radius: 25px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.register button:hover {
+  background: #bfbfe1;
+}

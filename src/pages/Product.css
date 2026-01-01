@@ -1,0 +1,33 @@
+*{
+  margin: 0;
+  padding: 0;
+}
+
+.box{
+
+  /* border: 2px solid black; */
+  width: 200px;
+  padding: 15px;
+  border-radius: 40px;
+  background-color: rgb(236, 243, 253);
+  display: flex;
+   flex-direction: column;
+   align-items: center;
+}
+
+
+img{
+    width: 100%;
+    /* height: 200px; */
+
+}
+.if_parent{
+  /* border: 2px solid black; */
+display: flex;
+flex-wrap: wrap;
+justify-content: center;
+gap: 50px;
+padding: 50px;
+background-color: #a1c5f2;
+
+}
