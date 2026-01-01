@@ -6,7 +6,7 @@ import Register from "./pages/Register";
 import Login from "./pages/Login";
 import Product from "./pages/Product";
 import Header from "./components/Header";
-import PageNotFound from "./pages/PagenotFound";
+import PageNotFound from "./pages/PageNotFound";
 import Footer from "./components/Footer";
 function App() {
   return (
